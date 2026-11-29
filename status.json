@@ -1,6 +1,6 @@
 {
-  "ok": true,
-  "ts": "2026-11-28T21:57:47.330Z",
+  "ok": false,
+  "ts": "2026-11-29T02:50:16.377Z",
   "source": "https://xn--42cah7d0cxcvbbb9x.com/",
-  "message": "ok"
+  "message": "Upstream HTTP 403"
 }
